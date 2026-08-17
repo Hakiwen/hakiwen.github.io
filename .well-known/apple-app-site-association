@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["CCNJKA2TA3.com.jbm.lifeos"],
+        "components": [ { "/": "/lifeos/*" } ]
+      }
+    ]
+  }
+}
