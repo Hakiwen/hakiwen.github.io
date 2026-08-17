@@ -1,3 +1,17 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><title>LifeOS</title></head>
-<body><p>LifeOS &harr; Meta Wearables callback endpoint. If you landed here in a
-browser, return to the LifeOS app on your phone.</p></body></html>
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LifeOS</title>
+<style>body{font-family:-apple-system,sans-serif;margin:15vh auto;max-width:340px;text-align:center}
+a.btn{display:block;background:#0a84ff;color:#fff;text-decoration:none;padding:14px;border-radius:12px;font-size:17px;margin-top:24px}</style>
+</head><body>
+<p>Returning you to LifeOS&hellip;</p>
+<a class="btn" id="open" href="#">Open LifeOS</a>
+<script>
+// Meta AI opens this callback in its in-app browser, where universal links
+// can't fire. Bridge to the app's custom scheme, carrying the FULL original
+// URL (query + fragment) so the SDK can parse the registration params.
+var target = "lifeos-mwdat://ul?u=" + encodeURIComponent(window.location.href);
+document.getElementById("open").href = target;
+window.location.replace(target);
+</script>
+</body></html>
